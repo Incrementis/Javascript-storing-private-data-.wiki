@@ -6,7 +6,7 @@
 [NEXT PROJECT  :arrow_forward: ](#)
 ***
 
-In other highlevel programming languages(like C++) [information hiding](https://www.webopedia.com/TERM/I/information_hiding.html) is a standard possibility.
+In other highlevel programming languages(like C++) [information hiding](https://www.webopedia.com/TERM/I/information_hiding.html) is often a standard possibility.
 In javascript information hiding could be done by using [closure](https://github.com/Incrementis/Javascript-closures-fact-one-/wiki).
 
 
