@@ -16,7 +16,37 @@ A class structure seen in the next picture
 could be done as follows:
 
 ```javascript
-alert("STILL IN WORK!");
+function myClass()
+{
+    // private member variable
+    var myAttribute = 0;
+    
+    
+    // First method
+    this.setAttribute = function(attribute)
+    {
+        myAttribute = attribute;
+    }
+    
+    // Second method
+    this.getAttribute = function()
+    {
+        return myAttribute;
+    }
+    
+}
+
+
+// Instance
+myInstance = new myClass();
+
+// Outputs 0
+console.log(myInstance.getAttribute());
+
+myInstance.setAttribute(42);
+
+// Outputs 42
+console.log(myInstance.getAttribute());
 ```
 
 
