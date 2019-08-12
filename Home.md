@@ -18,7 +18,7 @@ could be done as follows:
 ```javascript
 function myClass()
 {
-    // private member variable
+    // Private member variable
     var myAttribute = 0;
     
     
