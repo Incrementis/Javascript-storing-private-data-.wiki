@@ -49,6 +49,11 @@ myInstance.setAttribute(42);
 console.log(myInstance.getAttribute());
 ```
 
+Because of javascripts closure ability, the variable _**myAttribute**_ in the code snippet should be private.
+This means that a direct access to the variable with e.g. _**myInstance.myAttribute**_ should not be possible. 
+A self made access to the variable would offer the class methods _**this.setAttribute**_ and _**this.getAttribute**_.
+
+## Content
 
 
 
