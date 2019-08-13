@@ -54,8 +54,17 @@ This means that a direct access to the variable with e.g. _**myInstance.myAttrib
 A self made access to the variable would offer the class methods _**this.setAttribute**_ and _**this.getAttribute**_.
 
 ## Content
+The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
 
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-storing-private-data-/blob/master/wiki_images/Figure1.png)
 
+* Every cup in the picture should be clickable.
+* Only one cup should be the right one and left clicking it, would give positive points. The other cups would give negative points if left clicked.
+* The riddle offers an option for compensating negative points. The answer would be checked automatically by giving the correct input. 
+* Positive points for correct cup would be **50** when left clicked.
+* Positive points for riddle would be **30** when answered correctly.
+* Negative points for incorrect cups would be **-15** when left clicked.
+* Maximal rounds would be 5 when played to the end.
+* 🅱️ utton "_RESTART_" should refreshe the page.
 
-
-STILL IN WORK!
+To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
