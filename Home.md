@@ -3,7 +3,7 @@
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories">project!</a></sub>
 
 [:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-/wiki)|
-[NEXT PROJECT  :arrow_forward: ](#)
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-mutable-data-and-prototypes-/wiki)
 ***
 
 In other highlevel programming languages(like C++) [information hiding](https://www.webopedia.com/TERM/I/information_hiding.html) is often a standard possibility.
